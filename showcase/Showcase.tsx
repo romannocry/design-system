@@ -1,7 +1,7 @@
 import { createRoot } from "react-dom/client";
 import type { ReactNode } from "react";
 import tokens from "../src/tokens/tokens.json";
-import { Logo, Header, Navbar, PageLayout, PresentationLayout, DataGrid } from "../src/index";
+import { Logo, Header, Navbar, PageLayout, PresentationLayout, DataGrid, Card} from "../src/index";
 import "./showcase.css";
 
 const links = [{ label: "Overview", href: "#top" }, { label: "Details", href: "#top" }];
@@ -29,6 +29,11 @@ function Showcase() {
         </div>
       </section>
       <Demo name="Logo" code={`<Logo />`}><Logo /></Demo>
+<Demo name="Card" code={`<Card title="Title" footer="Footer">Content</Card>`}>
+  <Card title="Title" footer="Footer">
+    Content
+  </Card>
+</Demo>
       <Demo name="Header" code={`<Header title="Tech KPIs" summary="Monthly view" />`}><Header title="Tech KPIs" summary="Monthly view" /></Demo>
       <Demo name="Navbar" code={`<Navbar links={links} />`}><Navbar links={links} /></Demo>
       <Demo name="DataGrid" code={`<DataGrid rowData={rows} columnDefs={columns} />`}>
