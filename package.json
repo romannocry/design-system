@@ -2,22 +2,42 @@
   "name": "design-system",
   "version": "0.1.0",
   "type": "module",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
     "./style.css": "./dist/style.css"
   },
-  "sideEffects": ["*.css"],
+  "sideEffects": [
+    "*.css"
+  ],
   "scripts": {
     "tokens": "node scripts/build-tokens.mjs",
     "dev": "npm run tokens && vite --config showcase/vite.config.ts",
     "build": "npm run tokens && tsc --noEmit && vite build",
     "build:showcase": "npm run tokens && vite build --config showcase/vite.config.ts"
   },
-  "peerDependencies": { "react": ">=18", "react-dom": ">=18" },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
   "devDependencies": {
-    "@types/react": "18.3.12", "@types/react-dom": "18.3.1", "@vitejs/plugin-react": "4.3.4",
-    "react": "18.3.1", "react-dom": "18.3.1", "typescript": "5.6.3",
-    "vite": "5.4.11", "vite-plugin-dts": "4.3.0", "vite-plugin-singlefile": "2.0.3"
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vite-plugin-dts": "4.3.0",
+    "vite-plugin-singlefile": "2.0.3"
+  },
+  "dependencies": {
+    "ag-grid-community": "^37.0.0",
+    "ag-grid-react": "^37.0.0"
   }
 }
