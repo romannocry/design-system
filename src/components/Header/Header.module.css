@@ -1,0 +1,13 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-space-md);
+  padding: var(--ds-space-md) 0;
+  border-bottom: 4px solid var(--ds-color-accent);
+  color: var(--ds-color-text);
+  font-family: var(--ds-font-body);
+}
+.text { flex: 1; }
+.title { margin: 0; font-size: var(--ds-size-title); }
+.summary { margin: 0; font-size: var(--ds-size-body); }

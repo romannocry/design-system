@@ -1,0 +1,13 @@
+:root {
+  --ds-color-text: #14213d;
+  --ds-color-background: #ffffff;
+  --ds-color-surface: #eef2f7;
+  --ds-color-accent: #1f5fbf;
+  --ds-color-on-accent: #ffffff;
+  --ds-space-sm: 8px;
+  --ds-space-md: 16px;
+  --ds-space-lg: 32px;
+  --ds-font-body: Segoe UI, system-ui, sans-serif;
+  --ds-size-title: 28px;
+  --ds-size-body: 16px;
+}

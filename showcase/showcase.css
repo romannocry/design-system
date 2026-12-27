@@ -1,0 +1,9 @@
+body { margin: 0; background: var(--ds-color-background); color: var(--ds-color-text); font-family: var(--ds-font-body); }
+.showcase { max-width: 960px; margin: 0 auto; padding: var(--ds-space-lg) var(--ds-space-md); }
+.demo { margin-bottom: var(--ds-space-lg); }
+.frame { border: 1px solid var(--ds-color-surface); border-radius: 6px; padding: var(--ds-space-md); }
+.frame > div { height: auto; max-height: 420px; }
+pre { background: var(--ds-color-surface); padding: var(--ds-space-sm); overflow-x: auto; }
+.swatches { display: flex; flex-wrap: wrap; gap: var(--ds-space-md); }
+.swatches figure { margin: 0; }
+.swatches span { display: block; width: 96px; height: 56px; border: 1px solid var(--ds-color-surface); }

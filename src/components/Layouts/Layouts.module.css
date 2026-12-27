@@ -1,0 +1,9 @@
+.page { max-width: 1100px; margin: 0 auto; padding: 0 var(--ds-space-md); color: var(--ds-color-text); font-family: var(--ds-font-body); }
+.deck { display: grid; grid-template-columns: 220px 1fr; height: 100vh; color: var(--ds-color-text); background: var(--ds-color-background); font-family: var(--ds-font-body); }
+.menu { display: flex; flex-direction: column; gap: var(--ds-space-lg); padding: var(--ds-space-md); background: var(--ds-color-surface); overflow-y: auto; }
+.slides { overflow-y: auto; scroll-snap-type: y mandatory; }
+.slide { box-sizing: border-box; min-height: 100%; padding: var(--ds-space-lg); scroll-snap-align: start; }
+@media (max-width: 640px) {
+  .deck { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .menu { max-height: 35vh; }
+}
